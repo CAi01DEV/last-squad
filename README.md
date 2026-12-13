@@ -1,10 +1,14 @@
 # LAST SQUAD
 
+**[▶ PLAY NOW — Free browser game](https://cai01dev.github.io/last-squad/)**
+
+Play instantly in your browser. No download required.
+
 Start alone, build your squad and hold off increasingly dangerous waves. Shoot supply crates to recruit soldiers and upgrade your weapons.
 
 ![Gameplay](screenshots/02-gameplay.png)
 
-## Play
+## How to play locally
 
 Open `index.html` in a modern browser, or run:
 
